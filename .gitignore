@@ -1,0 +1,44 @@
+# Rust build artifacts
+/target/
+**/target/
+**/*.rs.bk
+
+# Git worktrees (isolated parallel agent workspaces)
+/.worktrees/
+
+# Node / Tauri frontend
+**/node_modules/
+**/dist/
+**/dist-ssr/
+**/.vite/
+apps/desktop/src-tauri/gen/
+
+# Android / Gradle
+**/.gradle/
+**/build/
+**/local.properties
+**/*.apk
+**/*.ap_
+**/*.dex
+**/*.keystore
+**/*.jks
+.kotlin/
+
+# Runtime state, certificates, logs, screenshots, recordings
+/.local/
+/artifacts/
+*.log
+*.mp4
+*.h264
+*.h265
+*.png
+!docs/**/*.png
+!apps/desktop/src-tauri/icons/*.png
+!apps/desktop/src/assets/*.png
+
+# IDE / OS
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

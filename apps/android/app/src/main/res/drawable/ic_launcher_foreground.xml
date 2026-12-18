@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Monitor Chassis -->
+    <path
+        android:fillColor="#1E293B"
+        android:strokeColor="#64748B"
+        android:strokeWidth="1.6"
+        android:pathData="M24,31 h48 a5,5 0 0 1 5,5 v28 a5,5 0 0 1 -5,5 h-48 a5,5 0 0 1 -5,-5 v-28 a5,5 0 0 1 5,-5 z" />
+
+    <!-- Monitor Glass Screen -->
+    <path android:pathData="M25.5,34.5 h45 a2.5,2.5 0 0 1 2.5,2.5 v24 a2.5,2.5 0 0 1 -2.5,2.5 h-45 a2.5,2.5 0 0 1 -2.5,-2.5 v-24 a2.5,2.5 0 0 1 2.5,-2.5 z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="23"
+                android:startY="34"
+                android:endX="73"
+                android:endY="64"
+                android:type="linear">
+                <item android:color="#0B162C" android:offset="0.0" />
+                <item android:color="#162344" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Monitor Stand -->
+    <path
+        android:fillColor="#64748B"
+        android:pathData="M43,69 h10 v6 h-10 z M37,74.5 h22 a1.5,1.5 0 0 1 0,3 h-22 a1.5,1.5 0 0 1 0,-3 z" />
+
+    <!-- Smartphone Silhouette -->
+    <path
+        android:fillColor="#0F172A"
+        android:strokeColor="#94A3B8"
+        android:strokeWidth="1.8"
+        android:pathData="M67,44 h15 a4,4 0 0 1 4,4 v26 a4,4 0 0 1 -4,4 h-15 a4,4 0 0 1 -4,-4 v-26 a4,4 0 0 1 4,-4 z" />
+
+    <!-- Smartphone Screen -->
+    <path
+        android:fillColor="#13203B"
+        android:pathData="M67.5,47 h14 a1.8,1.8 0 0 1 1.8,1.8 v24.4 a1.8,1.8 0 0 1 -1.8,1.8 h-14 a1.8,1.8 0 0 1 -1.8,-1.8 v-24.4 a1.8,1.8 0 0 1 1.8,-1.8 z" />
+
+    <!-- Glowing Infinity Energy Bridge -->
+    <path
+        android:pathData="M31,49 C31,41 42,41 49,49 C56,57 67,63 74,58 C80,54 79,45 72,44 C64,43 57,50 49,54 C42,58 31,57 31,49 Z"
+        android:strokeWidth="4.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="30"
+                android:startY="49"
+                android:endX="80"
+                android:endY="53"
+                android:type="linear">
+                <item android:color="#22D3EE" android:offset="0.0" />
+                <item android:color="#38BDF8" android:offset="0.45" />
+                <item android:color="#A78BFA" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Core Specular Filament -->
+    <path
+        android:pathData="M31,49 C31,41 42,41 49,49 C56,57 67,63 74,58 C80,54 79,45 72,44 C64,43 57,50 49,54 C42,58 31,57 31,49 Z"
+        android:strokeColor="#E0F2FE"
+        android:strokeAlpha="0.85"
+        android:strokeWidth="1.3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

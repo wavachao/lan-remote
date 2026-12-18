@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">局域网远控</string>
+    <string name="accessibility_service_label">局域网远控触控服务</string>
+    <string name="accessibility_service_description">允许局域网远控在被控端模式下注入触控手势、文本输入与系统导航按键。</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_connections">连接</string>
+    <string name="nav_discover">发现</string>
+    <string name="nav_host">被控</string>
+
+    <!-- Common -->
+    <string name="action_connect">连接</string>
+    <string name="action_reconnect">一键重连</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_save">保存</string>
+    <string name="action_save_connect">保存并连接</string>
+    <string name="action_edit">编辑</string>
+    <string name="action_delete">删除</string>
+    <string name="action_pin">置顶</string>
+    <string name="action_unpin">取消置顶</string>
+    <string name="action_close">关闭</string>
+    <string name="action_send">发送</string>
+    <string name="action_copy">复制</string>
+    <string name="copied_toast">已复制到剪贴板</string>
+    <string name="label_tls">TLS 1.3</string>
+    <string name="label_tls_recommended">启用 TLS 1.3 加密（推荐）</string>
+    <string name="label_local_ip">本机 IP %1$s</string>
+    <string name="label_this_device">本机</string>
+    <string name="label_online">在线</string>
+    <string name="label_offline">离线</string>
+    <string name="label_saved">已保存</string>
+    <string name="label_pinned">已置顶</string>
+
+    <!-- Connections Tab -->
+    <string name="connections_title">连接管理</string>
+    <string name="connections_subtitle">常用设备与最近连接记录</string>
+    <string name="connections_add">添加</string>
+    <string name="connections_section_pinned">置顶设备</string>
+    <string name="connections_section_recent">最近连接</string>
+    <string name="connections_empty_title">暂无已保存设备</string>
+    <string name="connections_empty_desc">成功连接过的设备会自动保存在这里，下次点一下即可直接重连，无需重复输入 IP 和 PIN。</string>
+    <string name="connections_go_discover">发现设备</string>
+    <string name="connections_add_manual">手动添加</string>
+    <string name="connections_ip_updated">检测到局域网新 IP：%1$s</string>
+    <string name="connections_dialog_add_title">添加 / 连接设备</string>
+    <string name="connections_dialog_edit_title">编辑已保存设备</string>
+    <string name="field_alias">设备备注（可选）</string>
+    <string name="field_alias_hint">例如：书房电脑、备用手机</string>
+    <string name="field_host">主机 IP / 地址</string>
+    <string name="field_host_hint">例如：192.168.1.100</string>
+    <string name="field_port">端口</string>
+    <string name="field_pin">6 位配对 PIN</string>
+    <string name="time_just_now">刚刚</string>
+    <string name="time_minutes_ago">%1$d 分钟前</string>
+    <string name="time_hours_ago">%1$d 小时前</string>
+    <string name="time_days_ago">%1$d 天前</string>
+
+    <!-- Discover Tab -->
+    <string name="discover_title">局域网发现</string>
+    <string name="discover_scanning">正在扫描同一局域网设备…</string>
+    <string name="discover_found_count">发现 %1$d 台在线设备</string>
+    <string name="discover_empty_title">正在搜索局域网设备</string>
+    <string name="discover_empty_desc">请在同 Wi-Fi 下的 Windows 电脑或其他 Android 手机开启被控端，或使用下方手动连接。</string>
+    <string name="discover_manual_title">手动输入地址连接</string>
+    <string name="discover_pin_dialog_title">连接到 %1$s</string>
+    <string name="discover_pin_dialog_desc">请输入被控端显示的 6 位 PIN，连接后将自动保存到「连接管理」供下次一键直连。</string>
+
+    <!-- Host Tab -->
+    <string name="host_title">本机被控端</string>
+    <string name="host_subtitle">允许局域网内的电脑或手机免 ADB 查看并控制本机</string>
+    <string name="host_running">被控服务运行中</string>
+    <string name="host_stopped">被控服务未开启</string>
+    <string name="host_connected_count">当前已连接控制端：%1$d 台</string>
+    <string name="host_config_hint">固定 PIN 与端口配置自动持久保存</string>
+    <string name="host_start">开启被控服务</string>
+    <string name="host_stop">停止被控服务</string>
+    <string name="host_boot_title">开机自启被控服务</string>
+    <string name="host_boot_desc">手机重启后自动以固定 PIN 广播并等待连接</string>
+    <string name="host_address_label">局域网地址</string>
+    <string name="host_pin_label">配对 PIN 码</string>
+    <string name="host_fingerprint_label">证书指纹 (SHA-256)</string>
+    <string name="host_port_label">TCP 端口</string>
+    <string name="host_fixed_pin_label">固定 6 位 PIN</string>
+    <string name="host_random_pin">随机</string>
+    <string name="host_permissions_title">免 ADB 权限检查 (%1$d/6)</string>
+    <string name="host_permissions_ready">全部就绪</string>
+    <string name="host_permissions_pending">待完成</string>
+    <string name="host_grant_all">一键申请所有权限</string>
+    <string name="host_recheck_all">重新检查权限</string>
+    <string name="host_perm_screen_title">屏幕录制 (MediaProjection)</string>
+    <string name="host_perm_screen_ok">已授权 — 正在采集真实画面</string>
+    <string name="host_perm_screen_missing">授权后可向控制端实时投屏</string>
+    <string name="host_perm_a11y_title">无障碍远程触控</string>
+    <string name="host_perm_a11y_ok">已开启 — 支持点击、滑动与中文输入</string>
+    <string name="host_perm_a11y_missing">需在系统无障碍设置中手动开启</string>
+    <string name="host_perm_restricted_title">Android 13+ / 厂商防杀设置</string>
+    <string name="host_perm_restricted_desc">在应用详情右上角 ⋮ 点「允许受限设置」，并开启自启动与无限制省电。</string>
+    <string name="host_perm_battery_title">后台电池白名单</string>
+    <string name="host_perm_battery_ok">已忽略电池优化 — 息屏不易被回收</string>
+    <string name="host_perm_battery_missing">加入白名单可防止后台断连</string>
+    <string name="host_perm_storage_title">所有文件访问 (/sdcard)</string>
+    <string name="host_perm_storage_ok">已授权 — 可远程浏览手机全部目录</string>
+    <string name="host_perm_storage_missing">授权后可远程访问手机内部存储</string>
+    <string name="host_perm_notif_audio_title">通知与内部音频采集</string>
+    <string name="host_perm_notif_audio_ok">通知与音频权限均已就绪</string>
+    <string name="host_perm_notif_audio_missing">用于保持后台服务运行及传输声音</string>
+    <string name="host_btn_grant">去授权</string>
+    <string name="host_btn_refresh">刷新</string>
+    <string name="host_btn_open">去开启</string>
+    <string name="host_btn_app_info">应用详情</string>
+    <string name="host_connected_peers_title">当前已连接控制端 (%1$d)</string>
+    <string name="toast_enable_accessibility">最后一步：请在无障碍设置中开启「局域网远控」以允许远程触控</string>
+    <string name="toast_all_permissions_ready">所有远程控制权限已就绪</string>
+
+    <!-- Remote Control Viewport -->
+    <string name="remote_connecting">正在连接 %1$s:%2$d…</string>
+    <string name="remote_waiting_video">已连接 %1$s — 正在加载画面…</string>
+    <string name="remote_error">连接失败：%1$s</string>
+    <string name="remote_disconnected">连接已断开</string>
+    <string name="remote_back_to_devices">返回连接管理</string>
+    <string name="remote_disconnect">断开连接</string>
+    <string name="remote_keyboard">系统键盘</string>
+    <string name="remote_hide_keyboard">收起</string>
+    <string name="remote_ime_placeholder">直接打字，实时输入到远程设备…</string>
+    <string name="remote_audio_on">声音已开</string>
+    <string name="remote_audio_muted">已静音</string>
+    <string name="remote_rotate">横竖屏</string>
+    <string name="remote_mode_direct">触屏模式</string>
+    <string name="remote_mode_trackpad">指针模式</string>
+    <string name="remote_mouse_pad_bar">鼠标辅助键</string>
+    <string name="remote_drag_hold">按住左键</string>
+    <string name="remote_scroll_up">滚轮 ↑</string>
+    <string name="remote_scroll_down">滚轮 ↓</string>
+    <string name="remote_zoom_reset">重置 %1$s</string>
+    <string name="remote_clipboard">同步剪贴板</string>
+    <string name="remote_clipboard_sent">已同步手机剪贴板到远程</string>
+    <string name="remote_files">文件传输</string>
+    <string name="remote_right_click">鼠标右键</string>
+    <string name="remote_show_desktop">显示桌面</string>
+    <string name="remote_task_view">任务视图</string>
+    <string name="remote_android_back">返回</string>
+    <string name="remote_android_home">主页</string>
+    <string name="remote_android_recents">多任务</string>
+    <string name="remote_android_vol_up">音量+</string>
+    <string name="remote_android_vol_down">音量-</string>
+    <string name="remote_android_power">电源</string>
+    <string name="remote_android_screen_off">熄屏</string>
+    <string name="remote_gesture_hint_pc">轻点=左键 · 单指滑=左键拖拽 · 长按=右键 · 双指滑=滚轮 · 双指捏合=缩放</string>
+    <string name="remote_gesture_hint_trackpad">单指滑=移鼠标 · 轻点=左键 · 双指点=右键 · 长按后滑=拖拽 · 双指滑=滚轮 · 捏合=缩放</string>
+    <string name="remote_toast_mode_pointer">指针模式：单指滑动移鼠标 · 双指滑动滚轮 · 双指轻点右键 · 长按后滑动拖拽</string>
+    <string name="remote_toast_mode_touch">触屏模式：指哪点哪 · 单指拖拽 · 长按右键 · 双指滑动滚轮</string>
+    <string name="remote_gesture_hint_android">支持手机原生多指触控 · 侧滑返回即远程返回</string>
+    <string name="remote_double_back_exit">再按一次返回将断开远程连接</string>
+    <string name="remote_files_title">远程文件管理</string>
+    <string name="remote_files_up">上一级</string>
+    <string name="remote_files_refresh">刷新</string>
+    <string name="remote_files_new_folder">新建文件夹名称</string>
+    <string name="remote_files_create">新建</string>
+    <string name="remote_files_empty">当前目录为空</string>
+    <string name="remote_files_open">打开</string>
+    <string name="remote_files_download">下载</string>
+</resources>

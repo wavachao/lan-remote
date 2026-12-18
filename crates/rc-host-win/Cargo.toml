@@ -1,0 +1,26 @@
+[package]
+name = "rc-host-win"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+anyhow.workspace = true
+bytes.workspace = true
+clap.workspace = true
+rc-discovery.workspace = true
+rc-media.workspace = true
+rc-proto.workspace = true
+rc-security.workspace = true
+rc-transport.workspace = true
+serde.workspace = true
+sha2.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tokio-rustls.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+windows.workspace = true

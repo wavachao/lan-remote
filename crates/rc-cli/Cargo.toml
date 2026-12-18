@@ -1,0 +1,22 @@
+[package]
+name = "rc-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+anyhow.workspace = true
+bytes.workspace = true
+clap.workspace = true
+rc-adb.workspace = true
+rc-client.workspace = true
+rc-discovery.workspace = true
+rc-media.workspace = true
+rc-proto.workspace = true
+rc-transport.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true

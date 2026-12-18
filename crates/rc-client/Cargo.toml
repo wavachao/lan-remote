@@ -1,0 +1,22 @@
+[package]
+name = "rc-client"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+bytes.workspace = true
+hex.workspace = true
+rc-adb.workspace = true
+rc-media.workspace = true
+rc-proto.workspace = true
+rc-security.workspace = true
+rc-transport.workspace = true
+serde.workspace = true
+sha2.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tracing.workspace = true
